@@ -53,4 +53,7 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 
 - [ ] https://workday.wd5.myworkdayjobs.com/Workday/job/Netherlands-Amsterdam/Associate-General-Counsel--Global-Legal-Services_JR-0110527 | Workday | Senior Manager, Legal Counsel | 2 Locations | posted: 2026-11-17 | scan: tracked
 
+- [ ] https://n26.com/en-eu/careers/positions/8456143?gh_jid=8456143 | N26 | Head of Cloud & AI Risk | Madrid | posted: 2026-12-07 | scan: tracked
+- [ ] https://n26.com/en-eu/careers/positions/8436991?gh_jid=8436991 | N26 | Legal Counsel Banking Law & Litigation | Berlin | posted: 2026-12-07 | scan: tracked
+
 ## Processed
