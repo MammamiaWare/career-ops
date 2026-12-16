@@ -58,4 +58,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 
 - [ ] https://jobs.ashbyhq.com/openai/e578b71c-63e8-4130-b8a6-d2240551f290 | OpenAI | Senior Counsel, Competition | London, UK · Brussels - Remote · Brussels · Belgium | posted: 2026-12-11 | scan: tracked
 
+- [ ] https://n26.com/en-eu/careers/positions/8161394?gh_jid=8161394 | N26 | Complaints Compliance Manager | Berlin | posted: 2026-08-27 | scan: tracked
+
 ## Processed
