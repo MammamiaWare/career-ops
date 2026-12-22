@@ -60,4 +60,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 
 - [ ] https://n26.com/en-eu/careers/positions/8161394?gh_jid=8161394 | N26 | Complaints Compliance Manager | Berlin | posted: 2026-08-27 | scan: tracked
 
+- [ ] https://job-boards.greenhouse.io/anthropic/jobs/5515865008 | Anthropic | Senior Privacy Counsel, EMEA | Dublin, IE | posted: 2026-12-22 | scan: tracked
+
 ## Processed
