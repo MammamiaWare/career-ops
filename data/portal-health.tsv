@@ -1810,3 +1810,17 @@ timestamp	company	status
 2026-12-22T12:27:27.877Z	Satispay	reachable
 2026-12-22T12:27:27.877Z	Scalapay	reachable
 2026-12-22T12:27:27.877Z	N26	reachable
+2026-12-23T12:01:42.592Z	Stripe	reachable
+2026-12-23T12:01:42.592Z	Workday	reachable
+2026-12-23T12:01:42.592Z	HubSpot	slug_gone
+2026-12-23T12:01:42.592Z	Intercom	reachable
+2026-12-23T12:01:42.592Z	Adyen	reachable
+2026-12-23T12:01:42.592Z	Elastic	reachable
+2026-12-23T12:01:42.592Z	Miro	reachable
+2026-12-23T12:01:42.592Z	Anthropic	reachable
+2026-12-23T12:01:42.592Z	OpenAI	reachable
+2026-12-23T12:01:42.592Z	Mistral AI	slug_gone
+2026-12-23T12:01:42.592Z	Hugging Face	reachable
+2026-12-23T12:01:42.592Z	Satispay	reachable
+2026-12-23T12:01:42.592Z	Scalapay	reachable
+2026-12-23T12:01:42.592Z	N26	reachable
